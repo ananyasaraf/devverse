@@ -4,12 +4,11 @@ export const portfolio = {
   name: 'Ananya Saraf',
   title: 'Associate Software Engineer',
 
-  intro:
-    'Software Engineer passionate about building impactful applications, solving real-world problems, and exploring innovative technologies.',
+intro:
+  'Software Engineer passionate about building real-world products, developing scalable applications, and turning ideas into practical solutions. Focused on full-stack development, problem-solving, and exploring technologies that make a difference.',
 
-  about:
-    'I am Ananya Saraf, a Computer Science Engineering graduate with a strong interest in software development, problem-solving, and building practical applications. I enjoy turning ideas into functional products using technologies like Java, Python, React, Node.js, and SQL. From developing full-stack web applications to exploring machine learning and deep learning, I love learning new technologies and challenging myself through projects. My goal is to become a skilled software engineer who builds scalable, efficient, and meaningful software.',
-
+about:
+  'I am Ananya Saraf, a Computer Science Engineering graduate and aspiring Software Engineer who enjoys building things from scratch and solving practical problems through technology. My interests span full-stack development, backend engineering, software architecture, and AI/ML. I work with technologies like Java, Python, JavaScript, React, Next.js, Node.js, Express, SQL, and PostgreSQL. I enjoy developing end-to-end applications, experimenting with new technologies, understanding how systems work behind the scenes, and continuously improving my engineering skills. Whether it is building web applications, working with APIs, developing interactive projects, or exploring new ideas, I believe in learning by building. My long-term vision is to become an exceptional software engineer and create scalable, innovative products that solve meaningful real-world problems.',
   interests: [
     'Full-Stack Development',
     'Software Engineering',
@@ -20,9 +19,7 @@ export const portfolio = {
     'Reading',
   ],
 
-  goals:
-    'My goal is to become an exceptional software engineer, build scalable real-world products, master software architecture and system design, and eventually create technology-driven products that solve meaningful problems and deliver lasting impact.',
-
+  goals: 'My goal is to become a highly skilled and versatile software engineer, capable of designing and building scalable, reliable, and impactful real-world applications. I aspire to master data structures, algorithms, software architecture, system design, and emerging technologies while continuously learning and improving. Ultimately, I want to build innovative, technology-driven products, solve meaningful real-world problems, and create something that makes a lasting difference.',
   github: 'https://github.com/ananyasaraf',
   linkedin: 'https://www.linkedin.com/in/ananya-saraf-0b7467226/',
   email: 'ananyasaraf0302@gmail.com',
@@ -97,7 +94,7 @@ export const portfolio = {
         'Sequelize',
         'JWT',
       ],
-      github: 'https://github.com/ananyasaraf',
+      github: 'https://github.com/ananyasaraf/Money_Split_app_front',
       demo: '',
       features: [
         'User authentication and account management',
@@ -139,7 +136,7 @@ export const portfolio = {
         'NumPy',
         'TensorFlow',
       ],
-      github: 'https://github.com/ananyasaraf',
+      github: 'https://github.com/ananyasaraf/Handwritten-Digit-Classification-using-ANN-',
       demo: '',
       features: [
         'Handwritten digit recognition',
@@ -160,7 +157,7 @@ export const portfolio = {
         'JSP',
         'Spring Boot',
       ],
-      github: 'https://github.com/ananyasaraf',
+      github: 'https://github.com/ananyasaraf/pharmacy-medicine-management-system',
       demo: '',
       features: [
         'Medicine and inventory management',
@@ -172,29 +169,19 @@ export const portfolio = {
 
   experience: [
     {
-      kind: 'Education',
-      what: 'B.Tech Computer Science Engineering, Medicaps University',
-      when: '2021–2025',
-    },
-    {
       kind: 'Internship',
       what: 'Software Engineering Intern, RackBank',
       when: '2025',
     },
-    {
-      kind: 'Internship',
-      what: 'AI & Machine Learning Intern, bluCursor',
-      when: 'Aug 2024 – Sep 2024',
+  {
+      kind: 'Job',
+      what: 'Associate Software Engineer,Einfochips an Arrow Company',
+      when: '2025-present',
     },
     {
-      kind: 'Achievement',
-      what: 'Handwritten Digit Classification using ANN – 98% Test Accuracy',
-      when: 'Project Achievement',
-    },
-    {
-      kind: 'Achievement',
-      what: 'Qualified Round 1 for Systems Software Developer at Vicharak',
-      when: 'Career Achievement',
+      kind: 'Education',
+      what: 'B.Tech Computer Science Engineering, Medicaps University',
+      when: '2021–2025',
     },
   ],
 };

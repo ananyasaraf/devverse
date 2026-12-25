@@ -65,7 +65,7 @@ const A = ({ href, children }: { href: string; children: React.ReactNode }) => <
 function Contact() {
   const [sent, setSent] = useState(false);
   return <div className="space-y-4">
-    <div className="flex flex-wrap gap-2"><A href={p.github}><Github size={16} />GitHub</A><A href={p.linkedin}><Linkedin size={16} />LinkedIn</A><A href={`mailto:${p.email}`}><Mail size={16} />{p.email}</A><A href={p.resume}><FileDown size={16} />Resume</A></div>
+    <div className="flex flex-wrap gap-2"><A href={p.github}><Github size={16} />GitHub</A><A href={p.linkedin}><Linkedin size={16} />LinkedIn</A><A href={`mailto:${p.email}`}><Mail size={16} />{p.email}</A><a className='inline-flex items-center gap-2 rounded-lg bg-[#10202b] px-3 py-2 text-white hover:bg-[#1d3a4d]' href="/Resume_Ananya.pdf" download="Resume_Ananya.pdf">Resume</a></div>
     <form onSubmit={e => { e.preventDefault(); const f = new FormData(e.currentTarget); window.location.href = `mailto:${p.email}?subject=${encodeURIComponent('Portfolio message from ' + f.get('name'))}&body=${encodeURIComponent(String(f.get('msg')))}`; setSent(true); }} className="space-y-2">
       <input name="name" required placeholder="Your name" aria-label="Your name" className="w-full rounded border p-2" />
       <textarea name="msg" required placeholder="Message" aria-label="Message" rows={4} className="w-full rounded border p-2" />
@@ -77,9 +77,9 @@ function Contact() {
 function Projects() {
   const i = useStore(s => s.project); const setI = (n: number) => useStore.getState().set({ project: n }); const pr = p.projects[i];
   return <div><div className="mb-3 flex flex-wrap gap-2">{p.projects.map((x, n) => <button key={n} onClick={() => setI(n)} className={`rounded px-3 py-1 text-sm ${n === i ? 'bg-[#ef476f] text-white' : 'bg-black/10'}`}>{x.title}</button>)}</div>
-    <div className="mb-3 flex h-32 items-center justify-center rounded-lg bg-gradient-to-br from-[#ef476f] to-[#ffd166] text-white">{pr.image ? <img src={pr.image} alt={pr.title} className="h-full w-full rounded-lg object-cover" /> : 'Project image'}</div>
+    {/* <div className="mb-3 flex h-32 items-center justify-center rounded-lg bg-gradient-to-br from-[#ef476f] to-[#ffd166] text-white">{pr.image ? <img src={pr.image} alt={pr.title} className="h-full w-full rounded-lg object-cover" /> : 'Project image'}</div> */}
     <p>{pr.description}</p><ul className="my-3 list-disc pl-5">{pr.features.map(f => <li key={f}>{f}</li>)}</ul>
-    <p className="mb-3 text-sm">Stack: {pr.tech.join(', ')}</p><div className="flex gap-2"><A href={pr.github}><Github size={16} />Repository</A><A href={pr.demo}><ExternalLink size={16} />Live demo</A></div></div>;
+    <p className="mb-3 text-sm">Stack: {pr.tech.join(', ')}</p><div className="flex gap-2"><A href={pr.github}><Github size={16} />Repository</A></div></div>;
 }
 
 function Settings_() {
